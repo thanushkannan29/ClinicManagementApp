@@ -1,0 +1,412 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DCB95193-5218-8A59-1285-FC175AC9D36A}|ClinicManagementApp\\ClinicManagementApp.csproj|c:\\users\\thanush.k\\downloads\\clinicmanagementapp\\clinicmanagementapp\\menuservices\\menuservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCB95193-5218-8A59-1285-FC175AC9D36A}|ClinicManagementApp\\ClinicManagementApp.csproj|solutionrelative:clinicmanagementapp\\menuservices\\menuservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCB95193-5218-8A59-1285-FC175AC9D36A}|ClinicManagementApp\\ClinicManagementApp.csproj|c:\\users\\thanush.k\\downloads\\clinicmanagementapp\\clinicmanagementapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCB95193-5218-8A59-1285-FC175AC9D36A}|ClinicManagementApp\\ClinicManagementApp.csproj|solutionrelative:clinicmanagementapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1009C03-47F1-6BF7-7B63-9FBB48392E85}|ClinicManagementBLLibrary\\ClinicManagementBLLibrary.csproj|c:\\users\\thanush.k\\downloads\\clinicmanagementapp\\clinicmanagementbllibrary\\interfaces\\ipatientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1009C03-47F1-6BF7-7B63-9FBB48392E85}|ClinicManagementBLLibrary\\ClinicManagementBLLibrary.csproj|solutionrelative:clinicmanagementbllibrary\\interfaces\\ipatientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1009C03-47F1-6BF7-7B63-9FBB48392E85}|ClinicManagementBLLibrary\\ClinicManagementBLLibrary.csproj|c:\\users\\thanush.k\\downloads\\clinicmanagementapp\\clinicmanagementbllibrary\\specialityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1009C03-47F1-6BF7-7B63-9FBB48392E85}|ClinicManagementBLLibrary\\ClinicManagementBLLibrary.csproj|solutionrelative:clinicmanagementbllibrary\\specialityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1009C03-47F1-6BF7-7B63-9FBB48392E85}|ClinicManagementBLLibrary\\ClinicManagementBLLibrary.csproj|c:\\users\\thanush.k\\downloads\\clinicmanagementapp\\clinicmanagementbllibrary\\interfaces\\ispecialityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1009C03-47F1-6BF7-7B63-9FBB48392E85}|ClinicManagementBLLibrary\\ClinicManagementBLLibrary.csproj|solutionrelative:clinicmanagementbllibrary\\interfaces\\ispecialityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1009C03-47F1-6BF7-7B63-9FBB48392E85}|ClinicManagementBLLibrary\\ClinicManagementBLLibrary.csproj|c:\\users\\thanush.k\\downloads\\clinicmanagementapp\\clinicmanagementbllibrary\\patientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1009C03-47F1-6BF7-7B63-9FBB48392E85}|ClinicManagementBLLibrary\\ClinicManagementBLLibrary.csproj|solutionrelative:clinicmanagementbllibrary\\patientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1009C03-47F1-6BF7-7B63-9FBB48392E85}|ClinicManagementBLLibrary\\ClinicManagementBLLibrary.csproj|c:\\users\\thanush.k\\downloads\\clinicmanagementapp\\clinicmanagementbllibrary\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1009C03-47F1-6BF7-7B63-9FBB48392E85}|ClinicManagementBLLibrary\\ClinicManagementBLLibrary.csproj|solutionrelative:clinicmanagementbllibrary\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1009C03-47F1-6BF7-7B63-9FBB48392E85}|ClinicManagementBLLibrary\\ClinicManagementBLLibrary.csproj|c:\\users\\thanush.k\\downloads\\clinicmanagementapp\\clinicmanagementbllibrary\\doctorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1009C03-47F1-6BF7-7B63-9FBB48392E85}|ClinicManagementBLLibrary\\ClinicManagementBLLibrary.csproj|solutionrelative:clinicmanagementbllibrary\\doctorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1009C03-47F1-6BF7-7B63-9FBB48392E85}|ClinicManagementBLLibrary\\ClinicManagementBLLibrary.csproj|c:\\users\\thanush.k\\downloads\\clinicmanagementapp\\clinicmanagementbllibrary\\interfaces\\idoctorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1009C03-47F1-6BF7-7B63-9FBB48392E85}|ClinicManagementBLLibrary\\ClinicManagementBLLibrary.csproj|solutionrelative:clinicmanagementbllibrary\\interfaces\\idoctorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82B16673-4DA7-7B90-35CD-5C871E110C33}|ClinicManagementDALLibrary\\ClinicManagementDALLibrary.csproj|c:\\users\\thanush.k\\downloads\\clinicmanagementapp\\clinicmanagementdallibrary\\contexts\\cliniccontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82B16673-4DA7-7B90-35CD-5C871E110C33}|ClinicManagementDALLibrary\\ClinicManagementDALLibrary.csproj|solutionrelative:clinicmanagementdallibrary\\contexts\\cliniccontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1009C03-47F1-6BF7-7B63-9FBB48392E85}|ClinicManagementBLLibrary\\ClinicManagementBLLibrary.csproj|c:\\users\\thanush.k\\downloads\\clinicmanagementapp\\clinicmanagementbllibrary\\interfaces\\iappointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1009C03-47F1-6BF7-7B63-9FBB48392E85}|ClinicManagementBLLibrary\\ClinicManagementBLLibrary.csproj|solutionrelative:clinicmanagementbllibrary\\interfaces\\iappointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82B16673-4DA7-7B90-35CD-5C871E110C33}|ClinicManagementDALLibrary\\ClinicManagementDALLibrary.csproj|c:\\users\\thanush.k\\downloads\\clinicmanagementapp\\clinicmanagementdallibrary\\appointmnetrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82B16673-4DA7-7B90-35CD-5C871E110C33}|ClinicManagementDALLibrary\\ClinicManagementDALLibrary.csproj|solutionrelative:clinicmanagementdallibrary\\appointmnetrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FA8085E-D059-8E67-8907-0EE2E301AB9C}|ClinicManagementModelsLibrary\\ClinicManagementModelsLibrary.csproj|c:\\users\\thanush.k\\downloads\\clinicmanagementapp\\clinicmanagementmodelslibrary\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FA8085E-D059-8E67-8907-0EE2E301AB9C}|ClinicManagementModelsLibrary\\ClinicManagementModelsLibrary.csproj|solutionrelative:clinicmanagementmodelslibrary\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FA8085E-D059-8E67-8907-0EE2E301AB9C}|ClinicManagementModelsLibrary\\ClinicManagementModelsLibrary.csproj|c:\\users\\thanush.k\\downloads\\clinicmanagementapp\\clinicmanagementmodelslibrary\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FA8085E-D059-8E67-8907-0EE2E301AB9C}|ClinicManagementModelsLibrary\\ClinicManagementModelsLibrary.csproj|solutionrelative:clinicmanagementmodelslibrary\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FA8085E-D059-8E67-8907-0EE2E301AB9C}|ClinicManagementModelsLibrary\\ClinicManagementModelsLibrary.csproj|c:\\users\\thanush.k\\downloads\\clinicmanagementapp\\clinicmanagementmodelslibrary\\speciality.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FA8085E-D059-8E67-8907-0EE2E301AB9C}|ClinicManagementModelsLibrary\\ClinicManagementModelsLibrary.csproj|solutionrelative:clinicmanagementmodelslibrary\\speciality.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1009C03-47F1-6BF7-7B63-9FBB48392E85}|ClinicManagementBLLibrary\\ClinicManagementBLLibrary.csproj|c:\\users\\thanush.k\\downloads\\clinicmanagementapp\\clinicmanagementbllibrary\\interfaces\\iadminservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1009C03-47F1-6BF7-7B63-9FBB48392E85}|ClinicManagementBLLibrary\\ClinicManagementBLLibrary.csproj|solutionrelative:clinicmanagementbllibrary\\interfaces\\iadminservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FA8085E-D059-8E67-8907-0EE2E301AB9C}|ClinicManagementModelsLibrary\\ClinicManagementModelsLibrary.csproj|c:\\users\\thanush.k\\downloads\\clinicmanagementapp\\clinicmanagementmodelslibrary\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FA8085E-D059-8E67-8907-0EE2E301AB9C}|ClinicManagementModelsLibrary\\ClinicManagementModelsLibrary.csproj|solutionrelative:clinicmanagementmodelslibrary\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82B16673-4DA7-7B90-35CD-5C871E110C33}|ClinicManagementDALLibrary\\ClinicManagementDALLibrary.csproj|c:\\users\\thanush.k\\downloads\\clinicmanagementapp\\clinicmanagementdallibrary\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82B16673-4DA7-7B90-35CD-5C871E110C33}|ClinicManagementDALLibrary\\ClinicManagementDALLibrary.csproj|solutionrelative:clinicmanagementdallibrary\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82B16673-4DA7-7B90-35CD-5C871E110C33}|ClinicManagementDALLibrary\\ClinicManagementDALLibrary.csproj|c:\\users\\thanush.k\\downloads\\clinicmanagementapp\\clinicmanagementdallibrary\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82B16673-4DA7-7B90-35CD-5C871E110C33}|ClinicManagementDALLibrary\\ClinicManagementDALLibrary.csproj|solutionrelative:clinicmanagementdallibrary\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCB95193-5218-8A59-1285-FC175AC9D36A}|ClinicManagementApp\\ClinicManagementApp.csproj|c:\\users\\thanush.k\\downloads\\clinicmanagementapp\\clinicmanagementapp\\clinicmanagementapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{DCB95193-5218-8A59-1285-FC175AC9D36A}|ClinicManagementApp\\ClinicManagementApp.csproj|solutionrelative:clinicmanagementapp\\clinicmanagementapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82B16673-4DA7-7B90-35CD-5C871E110C33}|ClinicManagementDALLibrary\\ClinicManagementDALLibrary.csproj|c:\\users\\thanush.k\\downloads\\clinicmanagementapp\\clinicmanagementdallibrary\\patientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82B16673-4DA7-7B90-35CD-5C871E110C33}|ClinicManagementDALLibrary\\ClinicManagementDALLibrary.csproj|solutionrelative:clinicmanagementdallibrary\\patientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82B16673-4DA7-7B90-35CD-5C871E110C33}|ClinicManagementDALLibrary\\ClinicManagementDALLibrary.csproj|c:\\users\\thanush.k\\downloads\\clinicmanagementapp\\clinicmanagementdallibrary\\doctorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82B16673-4DA7-7B90-35CD-5C871E110C33}|ClinicManagementDALLibrary\\ClinicManagementDALLibrary.csproj|solutionrelative:clinicmanagementdallibrary\\doctorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82B16673-4DA7-7B90-35CD-5C871E110C33}|ClinicManagementDALLibrary\\ClinicManagementDALLibrary.csproj|c:\\users\\thanush.k\\downloads\\clinicmanagementapp\\clinicmanagementdallibrary\\specialityrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82B16673-4DA7-7B90-35CD-5C871E110C33}|ClinicManagementDALLibrary\\ClinicManagementDALLibrary.csproj|solutionrelative:clinicmanagementdallibrary\\specialityrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82B16673-4DA7-7B90-35CD-5C871E110C33}|ClinicManagementDALLibrary\\ClinicManagementDALLibrary.csproj|c:\\users\\thanush.k\\downloads\\clinicmanagementapp\\clinicmanagementdallibrary\\clinicmanagementdallibrary.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{82B16673-4DA7-7B90-35CD-5C871E110C33}|ClinicManagementDALLibrary\\ClinicManagementDALLibrary.csproj|solutionrelative:clinicmanagementdallibrary\\clinicmanagementdallibrary.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ClinicContext.cs",
+              "DocumentMoniker": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementDALLibrary\\Contexts\\ClinicContext.cs",
+              "RelativeDocumentMoniker": "ClinicManagementDALLibrary\\Contexts\\ClinicContext.cs",
+              "ToolTip": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementDALLibrary\\Contexts\\ClinicContext.cs",
+              "RelativeToolTip": "ClinicManagementDALLibrary\\Contexts\\ClinicContext.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAEwEMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T09:26:29.643Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MenuServices.cs",
+              "DocumentMoniker": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementApp\\MenuServices\\MenuServices.cs",
+              "RelativeDocumentMoniker": "ClinicManagementApp\\MenuServices\\MenuServices.cs",
+              "ToolTip": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementApp\\MenuServices\\MenuServices.cs",
+              "RelativeToolTip": "ClinicManagementApp\\MenuServices\\MenuServices.cs",
+              "ViewState": "AgIAALoAAAAAAAAAAAAwwO4BAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T08:11:59.227Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IPatientService.cs",
+              "DocumentMoniker": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementBLLibrary\\Interfaces\\IPatientService.cs",
+              "RelativeDocumentMoniker": "ClinicManagementBLLibrary\\Interfaces\\IPatientService.cs",
+              "ToolTip": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementBLLibrary\\Interfaces\\IPatientService.cs",
+              "RelativeToolTip": "ClinicManagementBLLibrary\\Interfaces\\IPatientService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T05:07:21.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IDoctorService.cs",
+              "DocumentMoniker": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementBLLibrary\\Interfaces\\IDoctorService.cs",
+              "RelativeDocumentMoniker": "ClinicManagementBLLibrary\\Interfaces\\IDoctorService.cs",
+              "ToolTip": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementBLLibrary\\Interfaces\\IDoctorService.cs",
+              "RelativeToolTip": "ClinicManagementBLLibrary\\Interfaces\\IDoctorService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T05:01:08.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementApp\\Program.cs",
+              "RelativeDocumentMoniker": "ClinicManagementApp\\Program.cs",
+              "ToolTip": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementApp\\Program.cs",
+              "RelativeToolTip": "ClinicManagementApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T09:16:44.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ISpecialityService.cs",
+              "DocumentMoniker": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementBLLibrary\\Interfaces\\ISpecialityService.cs",
+              "RelativeDocumentMoniker": "ClinicManagementBLLibrary\\Interfaces\\ISpecialityService.cs",
+              "ToolTip": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementBLLibrary\\Interfaces\\ISpecialityService.cs",
+              "RelativeToolTip": "ClinicManagementBLLibrary\\Interfaces\\ISpecialityService.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAgwCgAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T04:54:57.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SpecialityService.cs",
+              "DocumentMoniker": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementBLLibrary\\SpecialityService.cs",
+              "RelativeDocumentMoniker": "ClinicManagementBLLibrary\\SpecialityService.cs",
+              "ToolTip": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementBLLibrary\\SpecialityService.cs",
+              "RelativeToolTip": "ClinicManagementBLLibrary\\SpecialityService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAUwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T10:39:43.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PatientService.cs",
+              "DocumentMoniker": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementBLLibrary\\PatientService.cs",
+              "RelativeDocumentMoniker": "ClinicManagementBLLibrary\\PatientService.cs",
+              "ToolTip": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementBLLibrary\\PatientService.cs",
+              "RelativeToolTip": "ClinicManagementBLLibrary\\PatientService.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAkwGEAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T10:37:02.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdminService.cs",
+              "DocumentMoniker": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementBLLibrary\\AdminService.cs",
+              "RelativeDocumentMoniker": "ClinicManagementBLLibrary\\AdminService.cs",
+              "ToolTip": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementBLLibrary\\AdminService.cs",
+              "RelativeToolTip": "ClinicManagementBLLibrary\\AdminService.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAuwIIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T07:59:40.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DoctorService.cs",
+              "DocumentMoniker": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementBLLibrary\\DoctorService.cs",
+              "RelativeDocumentMoniker": "ClinicManagementBLLibrary\\DoctorService.cs",
+              "ToolTip": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementBLLibrary\\DoctorService.cs",
+              "RelativeToolTip": "ClinicManagementBLLibrary\\DoctorService.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAADwv4IAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T05:11:33.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IAppointmentService.cs",
+              "DocumentMoniker": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementBLLibrary\\Interfaces\\IAppointmentService.cs",
+              "RelativeDocumentMoniker": "ClinicManagementBLLibrary\\Interfaces\\IAppointmentService.cs",
+              "ToolTip": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementBLLibrary\\Interfaces\\IAppointmentService.cs",
+              "RelativeToolTip": "ClinicManagementBLLibrary\\Interfaces\\IAppointmentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T05:10:09.026Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Doctor.cs",
+              "DocumentMoniker": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementModelsLibrary\\Doctor.cs",
+              "RelativeDocumentMoniker": "ClinicManagementModelsLibrary\\Doctor.cs",
+              "ToolTip": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementModelsLibrary\\Doctor.cs",
+              "RelativeToolTip": "ClinicManagementModelsLibrary\\Doctor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T09:19:36.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AppointmnetRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementDALLibrary\\AppointmnetRepository.cs",
+              "RelativeDocumentMoniker": "ClinicManagementDALLibrary\\AppointmnetRepository.cs",
+              "ToolTip": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementDALLibrary\\AppointmnetRepository.cs",
+              "RelativeToolTip": "ClinicManagementDALLibrary\\AppointmnetRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T09:24:42.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementModelsLibrary\\Patient.cs",
+              "RelativeDocumentMoniker": "ClinicManagementModelsLibrary\\Patient.cs",
+              "ToolTip": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementModelsLibrary\\Patient.cs",
+              "RelativeToolTip": "ClinicManagementModelsLibrary\\Patient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAtwA4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T09:22:14.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Speciality.cs",
+              "DocumentMoniker": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementModelsLibrary\\Speciality.cs",
+              "RelativeDocumentMoniker": "ClinicManagementModelsLibrary\\Speciality.cs",
+              "ToolTip": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementModelsLibrary\\Speciality.cs",
+              "RelativeToolTip": "ClinicManagementModelsLibrary\\Speciality.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T09:22:26.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IAdminServices.cs",
+              "DocumentMoniker": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementBLLibrary\\Interfaces\\IAdminServices.cs",
+              "RelativeDocumentMoniker": "ClinicManagementBLLibrary\\Interfaces\\IAdminServices.cs",
+              "ToolTip": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementBLLibrary\\Interfaces\\IAdminServices.cs",
+              "RelativeToolTip": "ClinicManagementBLLibrary\\Interfaces\\IAdminServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T07:59:11.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Appointment.cs",
+              "DocumentMoniker": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementModelsLibrary\\Appointment.cs",
+              "RelativeDocumentMoniker": "ClinicManagementModelsLibrary\\Appointment.cs",
+              "ToolTip": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementModelsLibrary\\Appointment.cs",
+              "RelativeToolTip": "ClinicManagementModelsLibrary\\Appointment.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA5wBUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T09:19:32.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementDALLibrary\\Interfaces\\IRepository.cs",
+              "RelativeDocumentMoniker": "ClinicManagementDALLibrary\\Interfaces\\IRepository.cs",
+              "ToolTip": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementDALLibrary\\Interfaces\\IRepository.cs",
+              "RelativeToolTip": "ClinicManagementDALLibrary\\Interfaces\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T09:23:38.109Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementDALLibrary\\Repository.cs",
+              "RelativeDocumentMoniker": "ClinicManagementDALLibrary\\Repository.cs",
+              "ToolTip": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementDALLibrary\\Repository.cs",
+              "RelativeToolTip": "ClinicManagementDALLibrary\\Repository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T09:25:01.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ClinicManagementApp.csproj",
+              "DocumentMoniker": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementApp\\ClinicManagementApp.csproj",
+              "RelativeDocumentMoniker": "ClinicManagementApp\\ClinicManagementApp.csproj",
+              "ToolTip": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementApp\\ClinicManagementApp.csproj",
+              "RelativeToolTip": "ClinicManagementApp\\ClinicManagementApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-13T09:18:38.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PatientRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementDALLibrary\\PatientRepository.cs",
+              "RelativeDocumentMoniker": "ClinicManagementDALLibrary\\PatientRepository.cs",
+              "ToolTip": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementDALLibrary\\PatientRepository.cs",
+              "RelativeToolTip": "ClinicManagementDALLibrary\\PatientRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T09:46:18.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DoctorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementDALLibrary\\DoctorRepository.cs",
+              "RelativeDocumentMoniker": "ClinicManagementDALLibrary\\DoctorRepository.cs",
+              "ToolTip": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementDALLibrary\\DoctorRepository.cs",
+              "RelativeToolTip": "ClinicManagementDALLibrary\\DoctorRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T09:24:43.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "SpecialityRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementDALLibrary\\SpecialityRepository.cs",
+              "RelativeDocumentMoniker": "ClinicManagementDALLibrary\\SpecialityRepository.cs",
+              "ToolTip": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementDALLibrary\\SpecialityRepository.cs",
+              "RelativeToolTip": "ClinicManagementDALLibrary\\SpecialityRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T09:23:28.203Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ClinicManagementDALLibrary.csproj",
+              "DocumentMoniker": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementDALLibrary\\ClinicManagementDALLibrary.csproj",
+              "RelativeDocumentMoniker": "ClinicManagementDALLibrary\\ClinicManagementDALLibrary.csproj",
+              "ToolTip": "C:\\Users\\Thanush.K\\Downloads\\ClinicManagementApp\\ClinicManagementDALLibrary\\ClinicManagementDALLibrary.csproj",
+              "RelativeToolTip": "ClinicManagementDALLibrary\\ClinicManagementDALLibrary.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-13T09:18:24.39Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
